@@ -1,0 +1,5 @@
+three.js 0.188 (MIT) https://threejs.org
+fflate (MIT)
+Rapier 3D 0.21 (Apache-2.0) https://rapier.rs
+빛 사진 workshop: @pmndrs/assets (CC0)
+위성 지도: Sentinel-2 cloudless by EOX IT Services GmbH, Contains modified Copernicus Sentinel data 2016 & 2017 (CC BY 4.0), 색을 밝게 고침
