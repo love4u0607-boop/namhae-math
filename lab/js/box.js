@@ -27,7 +27,7 @@ export default async function (ui) {
   const go = (N, s, goal = 0) => { S.N = N; list = boxes(N); S.i = s < 0 ? list.length + s : s; S.goal = goal; S.t = goal; load(); };
   const spanV = () => { const { a: h, b: d, c: w } = B, t = S.goal > .5; return t ? [w + 2 * h, 2 * d + 2 * h, h] : [w, d, h]; };
   const self = {
-    scene, S, lesson: '13·16차시 유자 담기와 알뜰한 상자', title: '어떤 상자가 종이를 가장 적게 쓸까?', law: ['최소 겉넓이의 원리', '부피가 같은 상자 가운데 정육면체에 가까울수록 겉넓이가 작아요. 쉽게 풀어 쓴 이름이에요.'], zoom: [2.5, 60], expo: .95,
+    scene, S, lesson: '17·20차시 유자 담기와 알뜰한 상자', title: '어떤 상자가 종이를 가장 적게 쓸까?', law: ['최소 겉넓이의 원리', '부피가 같은 상자 가운데 정육면체에 가까울수록 겉넓이가 작아요. 쉽게 풀어 쓴 이름이에요.'], zoom: [2.5, 60], expo: .95,
     views: { v: ['입체', () => { const [w, d, h] = spanV(), R = Math.max(w * 1.25, d * 1.15, h * 1.9, 4.5) + 1.6, z = S.goal > .5 ? -(B.a + B.b) / 2 * .5 : 0; return [V(R * .62, R * .74, R * 1.0 + z), V(0, h * .4, z)]; }], f: ['앞', () => { const [w, d, h] = spanV(); return [V(0, h / 2, Math.max(w * 1.5, h * 2.2, 5) + d), V(0, h / 2, 0)]; }], u: ['위', () => { const [w, d, h] = spanV(), z = S.goal > .5 ? -(B.a + B.b) / 2 : 0; return [V(0, Math.max(w * 1.25, d * 1.75, 5) + h, z + .02), V(0, 0, z)]; }], s: ['옆', () => { const [w, d, h] = spanV(); return [V(Math.max(d * 1.7, h * 2.2, 5) + w, h / 2, 0), V(0, h / 2, 0)]; }] },
     theory: [
       { h: '부피는 같은데 상자는 달라요', p: '<p>유자 24개를 한 줄로 담은 상자예요. 유자 한 개가 들어가는 칸을 한 변이 1인 정육면체로 보면 부피는 <b>24</b>예요.</p><p>3 × 2 × 4처럼 담아도 부피는 똑같이 24예요.</p>', on: () => { go(24, 0); ui.view('v'); } },

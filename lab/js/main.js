@@ -2,7 +2,7 @@ import { renderer, camera, controls, look, flyStep, drawTags, clearTags, pace, c
 import { basicHTML, basicAct } from './basics.js';
 import { play, toggle, soundOn } from './sound.js';
 const TOOL = { stack: [['ratio', '비율과 축척'], ['photo', '사진 자']], terrace: [['blocks', '쌓기나무'], ['rule', '규칙 상자']], weir: [['angle', '각도기'], ['graph', '그래프와 평균'], ['chance', '가능성 실험']], box: [['tile', '무늬 만들기'], ['net', '전개도']], fractal: [['fractal', '프랙털 그리기']], beach: [['sample', '어림 판']] };
-const DAYS = [['stack', '스카이워크', '조화수열', '바다로 뻗다'], ['terrace', '다랭이마을', '카발리에리의 원리', '땅을 일구다'], ['weir', '죽방렴', '큰 수의 법칙', '바다를 읽다'], ['box', '전통시장', '최소 겉넓이', '남해를 담다'], ['fractal', '바래길', '프랙털', '해안 길을 재다'], ['beach', '은모래비치', '페르미 추정', '바다를 지키다']];
+const DAYS = [['stack', '스카이워크', '무게중심', '남해를 만나다'], ['fractal', '바래길', '프랙털', '남해를 만나다'], ['terrace', '다랭이마을', '카발리에리의 원리', '조상의 지혜를 배우다'], ['weir', '죽방렴', '큰 수의 법칙', '조상의 지혜를 배우다'], ['box', '전통시장', '최소 겉넓이', '남해를 지키다'], ['beach', '은모래비치', '페르미 추정', '남해를 지키다']];
 const $ = i => document.getElementById(i), labs = {}; let cur = null, tab = 'b', step = 0, token = 0, ans = null;
 $('days').innerHTML = DAYS.map((d, i) => `<a href="#${d[0]}">${i + 1}일차 ${d[1]}<small>${d[3]}</small></a>`).join('');
 const saved = window.claude?.hot?.data || {};
